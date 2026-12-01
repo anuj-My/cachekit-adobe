@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionList>
+  <!-- Open http://localhost:8088 in Chrome to debug the panel. Remove from release builds. -->
+  <Extension Id="com.cachekit.ae.panel">
+    <HostList>
+      <Host Name="AEFT" Port="8088" />
+    </HostList>
+  </Extension>
+</ExtensionList>

@@ -1,0 +1,42 @@
+CACHEKIT - QUICK SETUP
+======================
+
+Unzip this folder first. Keep all the files together.
+
+
+AFTER EFFECTS
+-------------
+
+MAC:
+  1. Open Terminal (Cmd + Space, type "Terminal", press Enter).
+  2. Type  bash  and a space, drag "Install-Mac.command" into the Terminal
+     window, then press Enter.
+  3. Quit After Effects (Cmd + Q), reopen it, then go to
+     Window > Extensions > CacheKit
+
+WINDOWS:
+  1. Double-click "Install-Windows.bat".
+     (If Windows shows a blue warning, click "More info" > "Run anyway".)
+  2. Restart After Effects, then go to Window > Extensions > CacheKit
+
+
+PREMIERE PRO (version 25.6 or newer)
+------------------------------------
+
+  1. Install "UXP Developer Tool" from the Creative Cloud app (All apps).
+  2. Open it, click "Add Plugin", and pick premiere-uxp/manifest.json
+  3. With Premiere open, click "Load".
+     (Click Load again each time you restart Premiere.)
+
+  In each Premiere project, create these once:
+    - File > New > Adjustment Layer, renamed to:  CacheKit Adjustment
+    - A text graphic in the Project panel named:   CacheKit Text
+
+
+HOW TO USE
+----------
+
+  Cache tab:  Scan > tick folders > Delete selected > click again to confirm.
+  Layers tab: + Adjustment layer / + Text layer to add, Remove to delete.
+
+This is an early version. Try it on a test project first.

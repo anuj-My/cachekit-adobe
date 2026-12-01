@@ -1,0 +1,21 @@
+{
+  "name": "cachekit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cache cleaner + adjustment/text layer tools for Premiere Pro (UXP) and After Effects (CEP).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test && npm run build",
+    "install:ae": "node scripts/install-cep.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
